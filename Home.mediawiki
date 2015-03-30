@@ -1,19 +1,13 @@
-忘れっぽいのでメモ……。
+==書籍==
 
-*目次 [#d03d5ffe]
-
-#contents
-
-*書籍 [#fc345af1]
-
-**自然言語処理 [#g09dcdbf]
--Opinion mining and sentiment analysis. Bo Pang and Lillian Lee. Foundations and Trends in Information Retrieval, Vol.2, No.1-2, pp. 1&#8211;135, 2008. [[pdf:http://www.cs.cornell.edu/home/llee/omsa/omsa.pdf]] [[url:http://www.cs.cornell.edu/home/llee/opinion-mining-sentiment-analysis-survey.html]]
--Speech and Language Processing 2nd Edition
--自然言語処理, 天野真家ら
--[[Foundations of Statistical Natural Language Processing:http://nlp.hil.ntt.co.jp/shokiwiki/index.php?%BC%E3%BC%EA%A4%CE%CE%D8%B9%D6]]
--確率的言語モデル, 北研二
--自然言語処理―基礎と応用―, 田中穂積（監修）
--自然言語処理, 長尾真（編）
+===自然言語処理===
+*Opinion mining and sentiment analysis. Bo Pang and Lillian Lee. Foundations and Trends in Information Retrieval, Vol.2, No.1-2, pp. 1&#8211;135, 2008. [[pdf:http://www.cs.cornell.edu/home/llee/omsa/omsa.pdf]] [[url:http://www.cs.cornell.edu/home/llee/opinion-mining-sentiment-analysis-survey.html]]
+*Speech and Language Processing 2nd Edition
+*自然言語処理, 天野真家ら
+*[[Foundations of Statistical Natural Language Processing:http://nlp.hil.ntt.co.jp/shokiwiki/index.php?%BC%E3%BC%EA%A4%CE%CE%D8%B9%D6]]
+*確率的言語モデル, 北研二
+*自然言語処理―基礎と応用―, 田中穂積（監修）
+*自然言語処理, 長尾真（編）
 
 **情報検索 [#cad5778a]
 -Introduction to Information Retrieval, Christopher D. Manning, Cambridge University Press, 2008.
