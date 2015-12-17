@@ -1,4 +1,6 @@
 # References for Automatic Summarization Research
+The following list includes the papers published in Japanese.
+
 ## Single-Document Summarization
 ## Multi-Document Summarization
 ### Submodular Optimization
