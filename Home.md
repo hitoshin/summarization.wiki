@@ -2,6 +2,7 @@
 # Multi-Document Summarization
 # Generating new sentences
 ## Sentence Compression
+* [[Overcoming the lack of parallel data in sentence compression]] (Filippova and Altun, EMNLP 2013)
 * [[Sentence Compression by Deletion with LSTMs]] (Filippova et al., EMNLP 2015)
 
 ## Sentence Fusion
