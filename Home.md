@@ -1,6 +1,8 @@
 # References for Automatic Summarization Research
 ## Single-Document Summarization
 ## Multi-Document Summarization
+### Submodular Optimization
+
 ## Generating new sentences
 ### Sentence Compression
 * [[Overcoming the lack of parallel data in sentence compression]] (Filippova and Altun, EMNLP 2013)
